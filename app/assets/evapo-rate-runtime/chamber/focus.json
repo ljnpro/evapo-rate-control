@@ -1,0 +1,202 @@
+{
+ "heating": {
+  "file": "focus_heating.webp",
+  "bytes": 47666,
+  "size": [
+   1761,
+   1721
+  ],
+  "rect": [
+   0.378726,
+   0.556642,
+   0.588719,
+   0.967088
+  ],
+  "subject": [
+   0.42846,
+   0.62404,
+   0.56118,
+   0.912
+  ],
+  "scale": 2.9118,
+  "edge_alpha_max": 0.0,
+  "shadow": {
+   "file": "focus_heating_shadow.webp",
+   "bytes": 21096,
+   "size": [
+    880,
+    860
+   ],
+   "peak_alpha": 0.3458
+  },
+  "timings": {
+   "off_s": 9.5,
+   "shadow_s": 14.0,
+   "on_s": 10.8
+  },
+  "on": {
+   "file": "focus_heating_on.webp",
+   "bytes": 134576,
+   "size": [
+    1002,
+    1111
+   ],
+   "rect": [
+    0.431553,
+    0.640353,
+    0.551037,
+    0.905318
+   ]
+  }
+ },
+ "cooling": {
+  "file": "focus_cooling.webp",
+  "bytes": 106062,
+  "size": [
+   1761,
+   1603
+  ],
+  "rect": [
+   0.380973,
+   0.148132,
+   0.763467,
+   0.844483
+  ],
+  "subject": [
+   0.40859,
+   0.20351,
+   0.73593,
+   0.78935
+  ],
+  "scale": 1.5986,
+  "edge_alpha_max": 0.0,
+  "shadow": {
+   "file": "focus_cooling_shadow.webp",
+   "bytes": 26474,
+   "size": [
+    880,
+    801
+   ],
+   "peak_alpha": 0.3458
+  },
+  "timings": {
+   "off_s": 10.1,
+   "shadow_s": 16.5,
+   "on_s": 10.7
+  },
+  "on": {
+   "file": "focus_cooling_on.webp",
+   "bytes": 72028,
+   "size": [
+    1152,
+    884
+   ],
+   "rect": [
+    0.408992,
+    0.336664,
+    0.659209,
+    0.720678
+   ]
+  }
+ },
+ "drying": {
+  "file": "focus_drying.webp",
+  "bytes": 145650,
+  "size": [
+   1691,
+   1761
+  ],
+  "rect": [
+   0.32422,
+   0.0,
+   0.685391,
+   0.752243
+  ],
+  "subject": [
+   0.35191,
+   0.048,
+   0.65777,
+   0.69692
+  ],
+  "scale": 1.6257,
+  "edge_alpha_max": 0.0,
+  "shadow": {
+   "file": "focus_drying_shadow.webp",
+   "bytes": 18976,
+   "size": [
+    845,
+    880
+   ],
+   "peak_alpha": 0.3458
+  },
+  "timings": {
+   "off_s": 12.4,
+   "shadow_s": 17.9,
+   "on_s": 14.2
+  },
+  "on": {
+   "file": "focus_drying_on.webp",
+   "bytes": 209286,
+   "size": [
+    1099,
+    1354
+   ],
+   "rect": [
+    0.410295,
+    0.100384,
+    0.645023,
+    0.67877
+   ]
+  }
+ },
+ "humidifying": {
+  "file": "focus_humidifying.webp",
+  "bytes": 48252,
+  "size": [
+   1761,
+   1541
+  ],
+  "rect": [
+   0.23649,
+   0.219568,
+   0.486917,
+   0.65785
+  ],
+  "subject": [
+   0.26407,
+   0.27481,
+   0.42361,
+   0.57307
+  ],
+  "scale": 2.4417,
+  "edge_alpha_max": 0.0,
+  "shadow": {
+   "file": "focus_humidifying_shadow.webp",
+   "bytes": 17212,
+   "size": [
+    880,
+    770
+   ],
+   "peak_alpha": 0.3458
+  },
+  "timings": {
+   "off_s": 11.4,
+   "shadow_s": 16.9,
+   "on_s": 13.4
+  },
+  "on": {
+   "file": "focus_humidifying_on.webp",
+   "bytes": 78954,
+   "size": [
+    919,
+    862
+   ],
+   "rect": [
+    0.289391,
+    0.320535,
+    0.42008,
+    0.5657
+   ]
+  }
+ }
+}

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>KCM · Climate control</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">KCM<span> / </span></span><h1>Climate control</h1></div>
+    <div class="top-actions"><span id="mode-badge" class="pill neutral">Connecting</span><button id="emergency-stop" class="button emergency" type="button">Stop All</button></div>
+  </header>
+  <main>
+    <section id="safety-banner" class="notice" role="status"><div><strong id="safety-title">Connecting to local service</strong><p id="safety-message"></p></div><button id="reset-emergency" class="button small" hidden>Clear stop lock</button></section>
+    <div id="error-banner" class="error-banner" role="alert" hidden><span id="error-text"></span><button id="dismiss-error" aria-label="Dismiss error">×</button></div>
+    <div class="workspace">
+      <aside class="control-column">
+        <section class="panel control-panel">
+          <div class="section-heading"><h2>Targets</h2><span id="recording-badge" class="pill neutral">Ready</span></div>
+          <form id="start-form">
+            <label class="target-field" for="sp1"><span>Temperature</span><span class="input-with-unit"><input id="sp1" type="number" step="0.1" value="25" required inputmode="decimal"><span>°C</span></span><span class="target-caption"><small>Cooling + heating</small><span id="temperature-state" class="group-status">Idle</span></span></label>
+            <label class="target-field" for="sp3"><span>Humidity</span><span class="input-with-unit"><input id="sp3" type="number" step="0.1" min="0" max="100" value="50" required inputmode="decimal"><span>%RH</span></span><span class="target-caption"><small>Drying + humidifying</small><span id="humidity-state" class="group-status">Idle</span></span></label>
+            <button id="start-button" class="button primary start-button" type="submit" disabled>Start</button>
+          </form>
+          <button id="stop-control" class="button stop-control" disabled>Stop &amp; Save</button>
+          <p class="microcopy">Interlocked · 180s buffer</p>
+          <div id="stop-results" class="stop-results" hidden aria-live="polite"></div>
+        </section>
+        <details class="panel connection-panel">
+          <summary><span>Connection</span><span id="connection-status" class="status-text"><span class="status-dot"></span>Offline</span></summary>
+          <div class="details-content">
+            <label class="field-label" for="mode"><span>Device</span><select id="mode"><option value="simulation">Preview</option><option value="serial">RS485 controller</option></select></label>
+            <div id="serial-options" hidden>
+              <label class="field-label" for="port"><span>Port <button type="button" id="refresh-ports" class="text-button">Refresh</button></span><select id="port"><option value="">Select port</option></select></label>
+              <div class="connection-grid"><label class="field-label" for="baudrate"><span>Baud rate</span><select id="baudrate"><option>9600</option><option>19200</option><option>38400</option><option>4800</option><option>2400</option><option>115200</option></select></label><label class="field-label" for="address"><span>Address</span><input id="address" type="number" min="1" max="247" step="1" value="1"></label></div>
+              <p class="connection-note">Release the port in KingCreate first. Connecting reads only; Start writes targets.</p>
+            </div>
+            <div class="connection-buttons"><button id="connect" class="button">Connect preview</button><button id="disconnect" class="button ghost" disabled>Disconnect</button></div>
+            <p id="connection-detail" class="microcopy">No device is connected automatically.</p>
+          </div>
+        </details>
+        <p class="device-caption">KCM-XJ4 · Four independent sensors</p>
+      </aside>
+
+      <div class="monitor-column">
+        <section class="sensor-grid" aria-label="Live sensor readings">
+          <article class="sensor-card ch1"><div class="sensor-heading"><span><span class="dot"></span>Cooling</span><span class="sensor-tag">01</span></div><div class="reading"><strong id="pv1">—</strong><span>°C</span></div><div class="sensor-footer"><span>SP <b id="current-sp1">—</b></span><span id="output1">—</span></div><p id="alarm1" class="sensor-alert" hidden></p></article>
+          <article class="sensor-card ch2"><div class="sensor-heading"><span><span class="dot"></span>Heating</span><span class="sensor-tag">02</span></div><div class="reading"><strong id="pv2">—</strong><span>°C</span></div><div class="sensor-footer"><span>SP <b id="current-sp2">—</b></span><span id="output2">—</span></div><p id="alarm2" class="sensor-alert" hidden></p></article>
+          <article class="sensor-card ch3"><div class="sensor-heading"><span><span class="dot"></span>Drying</span><span class="sensor-tag">03</span></div><div class="reading"><strong id="pv3">—</strong><span>%RH</span></div><div class="sensor-footer"><span>SP <b id="current-sp3">—</b></span><span id="output3">—</span></div><p id="alarm3" class="sensor-alert" hidden></p></article>
+          <article class="sensor-card ch4"><div class="sensor-heading"><span><span class="dot"></span>Humidifying</span><span class="sensor-tag">04</span></div><div class="reading"><strong id="pv4">—</strong><span>%RH</span></div><div class="sensor-footer"><span>SP <b id="current-sp4">—</b></span><span id="output4">—</span></div><p id="alarm4" class="sensor-alert" hidden></p></article>
+        </section>
+        <section class="panel trends-panel">
+          <div class="section-heading trends-heading"><div><h2>Live trends</h2><div class="run-label"><span class="status-dot" id="run-dot"></span><span id="run-status">Ready to record</span></div></div><div class="export-actions"><a id="export-csv" class="button export-primary disabled" aria-disabled="true">Export CSV <span aria-hidden="true">↓</span></a><details class="export-menu"><summary class="button ghost" aria-label="More export options">···</summary><div class="export-options"><button id="export-png" disabled>Save chart as PNG</button><a id="export-json" class="disabled" aria-disabled="true">Export JSON</a></div></details></div></div>
+          <div class="session-strip"><div><span id="elapsed">00:00:00</span><span class="separator">/</span><span><b id="sample-count">0</b> samples</span></div><label><span class="sr-only">Chart range</span><select id="chart-window"><option value="15">Last 15 min</option><option value="5">Last 5 min</option><option value="30">Last 30 min</option><option value="all">All loaded</option></select></label></div>
+          <div class="chart-block"><div class="chart-heading"><h3>Temperature <span>°C</span></h3><div class="legend"><span><i class="line ch1"></i>Cooling</span><span><i class="line ch2"></i>Heating</span><span><i class="line dashed"></i>Target</span></div></div><div class="chart-wrap"><canvas id="temperature-chart" role="img" aria-label="Temperature chart"></canvas><div id="temperature-empty" class="chart-empty"><strong>Your temperature trend starts here.</strong><span>Set a target, then press Start.</span></div></div></div>
+          <div class="chart-block"><div class="chart-heading"><h3>Humidity <span>%RH</span></h3><div class="legend"><span><i class="line ch3"></i>Drying</span><span><i class="line ch4"></i>Humidifying</span><span><i class="line dashed"></i>Target</span></div></div><div class="chart-wrap"><canvas id="humidity-chart" role="img" aria-label="Humidity chart"></canvas><div id="humidity-empty" class="chart-empty"><strong>Every sensor, recorded separately.</strong><span>All four channels are included in your export.</span></div></div></div>
+          <div class="chart-footer"><span>CSV includes every sample, ready for Excel.</span><span id="last-update">Waiting for data</span></div>
+        </section>
+        <div class="secondary-grid">
+          <details class="panel history-panel"><summary><span>Sessions</span><span id="history-count" class="subtle">0</span></summary><div id="run-history" class="history-list"><p class="empty-list">Your saved sessions will appear here.</p></div></details>
+          <details class="panel events-panel"><summary><span>Activity</span><span class="subtle">Recent events</span></summary><ol id="event-list" class="event-list"><li class="empty-list">No events yet.</li></ol></details>
+        </div>
+        <details class="panel parameters-panel"><summary><span>Controller parameters</span><span class="subtle">Read only</span></summary><div id="parameters" class="parameter-grid"></div></details>
+      </div>
+    </div>
+    <footer class="page-footer"><span>Close tab does not stop recording.</span><span id="footer-status">Local workspace</span></footer>
+  </main>
+  <div id="toast" role="status" class="toast" hidden></div>
+</body>
+</html>

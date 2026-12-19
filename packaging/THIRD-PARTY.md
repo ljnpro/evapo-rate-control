@@ -17,7 +17,7 @@ The Windows toolchain archive contains CPython and pinned wheels. The [manifest]
 
 ## License materials
 
-`licenses/` includes the CPython license, the third-party license directory from the matching Astral full Windows build, pySerial's BSD license, the Qt GPL/LGPL texts and the notices from each wheel's top-level distribution metadata. The authors' additional notices inside the wheels are preserved verbatim. Fonts and their notices travel together under `source/app/assets/fonts/` and in the Windows bundle's assets.
+`licenses/` includes the CPython license, the third-party license directory from the matching Astral full Windows build, pySerial's BSD license, the Qt GPL/LGPL texts and the notices from each wheel's top-level distribution metadata. The authors' additional notices inside the wheels are preserved verbatim. Fonts and their notices travel together under `app/assets/fonts/` and in the Windows bundle's assets.
 
 Qt for Python publishes several licensing options. The upstream licensing guide and module catalog identify the terms attached to individual modules, tools and embedded libraries. Qt remains dynamically linked in the shipped Windows bundle. Rebuilding with a modified, compatible Qt distribution requires changing the wheel manifest/lock, supplying the matching libraries, regenerating the bundle and repeating the tests. [Qt licensing](https://doc.qt.io/qt-6/licensing.html) · [Third-party components in Qt](https://doc.qt.io/qt-6/licenses-used-in-qt.html) · [Qt for Python licensing](https://doc.qt.io/qtforpython-6/licenses.html)
 

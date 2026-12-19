@@ -1,0 +1,90 @@
+{
+ "heating": {
+  "file": "layer_heating.webp",
+  "rect": [
+   0.39618,
+   0.60208,
+   0.57361,
+   0.90903
+  ],
+  "size": [
+   511,
+   442
+  ],
+  "bytes": 64308,
+  "render_s": 4.1,
+  "pixel_rect": [
+   1141,
+   867,
+   511,
+   442
+  ],
+  "mask": "effect"
+ },
+ "cooling": {
+  "file": "layer_cooling.webp",
+  "rect": [
+   0.38958,
+   0.31181,
+   0.5434,
+   0.73542
+  ],
+  "size": [
+   443,
+   610
+  ],
+  "bytes": 109550,
+  "render_s": 4.5,
+  "pixel_rect": [
+   1122,
+   449,
+   443,
+   610
+  ],
+  "mask": "effect"
+ },
+ "humidifying": {
+  "file": "layer_humidifying.webp",
+  "rect": [
+   0.26076,
+   0.25694,
+   0.47465,
+   0.62292
+  ],
+  "size": [
+   616,
+   527
+  ],
+  "bytes": 108272,
+  "render_s": 5.6,
+  "pixel_rect": [
+   751,
+   370,
+   616,
+   527
+  ],
+  "mask": "effect"
+ },
+ "drying": {
+  "file": "layer_drying.webp",
+  "rect": [
+   0.34965,
+   0.09097,
+   0.66111,
+   0.70556
+  ],
+  "size": [
+   897,
+   885
+  ],
+  "bytes": 133286,
+  "render_s": 9.3,
+  "pixel_rect": [
+   1007,
+   131,
+   897,
+   885
+  ],
+  "mask": "effect"
+ }
+}

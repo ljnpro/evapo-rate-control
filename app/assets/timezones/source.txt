@@ -1,0 +1,1 @@
+IANA America/New_York from tzdata 2026.5; includes EST/EDT rules. UTC is the canonical recording clock.

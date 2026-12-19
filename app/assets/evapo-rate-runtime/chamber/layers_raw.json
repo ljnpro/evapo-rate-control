@@ -1,0 +1,62 @@
+{
+ "heating": {
+  "file": "layer_heating.webp",
+  "rect": [
+   0.39632,
+   0.60185,
+   0.5752,
+   0.93
+  ],
+  "size": [
+   515,
+   473
+  ],
+  "bytes": 33554,
+  "render_s": 4.1
+ },
+ "cooling": {
+  "file": "layer_cooling.webp",
+  "rect": [
+   0.3896,
+   0.3121,
+   0.5435,
+   0.7356
+  ],
+  "size": [
+   443,
+   610
+  ],
+  "bytes": 49882,
+  "render_s": 4.5
+ },
+ "humidifying": {
+  "file": "layer_humidifying.webp",
+  "rect": [
+   0.2551,
+   0.2568,
+   0.47433,
+   0.62257
+  ],
+  "size": [
+   632,
+   527
+  ],
+  "bytes": 44668,
+  "render_s": 5.6
+ },
+ "drying": {
+  "file": "layer_drying.webp",
+  "rect": [
+   0.3459,
+   0.04,
+   0.6638,
+   0.7049
+  ],
+  "size": [
+   915,
+   958
+  ],
+  "bytes": 92524,
+  "render_s": 9.3
+ }
+}

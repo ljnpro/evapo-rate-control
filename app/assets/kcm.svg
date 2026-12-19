@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- Evapo Rate. One continuous line runs along the still surface of deep
+       water, lifts off in a single rising curve - vapour leaving, and the
+       rate it leaves at - and dissolves into three diminishing points.
+       Ink tile, deep teal water, porcelain line. tools/make-icon.py thickens
+       the line and drops the finest details for the 16-24 px entries. -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="16" x2="0" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#32333A"/>
+      <stop offset="1" stop-color="#161719"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="172" x2="0" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2C5A5D"/>
+      <stop offset="1" stop-color="#152A2C"/>
+    </linearGradient>
+
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="54" fill="url(#tile)"/>
+  <!-- Water drawn to the tile's own bottom corners (Qt SVG ignores clip-path). -->
+  <path id="water" d="M16 172 H240 V186 A54 54 0 0 1 186 240 H70 A54 54 0 0 1 16 186 Z" fill="url(#water)"/>
+  <path id="surface" d="M92 172 H239" stroke="#F4F1EC" stroke-opacity="0.32" stroke-width="3"/>
+  <path id="line" d="M50 172 H92 C142 172 165 134 180 108" fill="none" stroke="#F4F1EC" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle id="vapour1" cx="191.7" cy="84.9" r="6.5" fill="#F4F1EC"/>
+  <circle id="vapour2" cx="200.8" cy="62.8" r="5" fill="#F4F1EC" fill-opacity="0.9"/>
+  <circle id="vapour3" cx="207.5" cy="42.8" r="4" fill="#F4F1EC" fill-opacity="0.78"/>
+  <rect id="edge" x="16.75" y="16.75" width="222.5" height="222.5" rx="53.25" fill="none" stroke="#F4F1EC" stroke-opacity="0.14" stroke-width="1.5"/>
+</svg>

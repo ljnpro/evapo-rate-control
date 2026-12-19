@@ -1,0 +1,14 @@
+Evapo-Rate R51.2 for Windows x64
+
+Close any other Evapo-Rate window first. Use the Evapo-Rate Start menu folder.
+
+Example Plot opens a recorded drying test without connecting to equipment.
+Evapo-Rate Demo lets you practice with simulated readings.
+Evapo-Rate connects to the chamber. Follow the lab's operating procedure.
+Software Guide covers the controls and plots. Product Manual covers the chamber.
+
+After a confirmed Stop & Save, look for trend.png next to samples.csv.
+Use Plot run to open a recording, Copy plot to paste a figure, or Save plot
+to write another PNG. Keep the whole run folder for analysis.
+
+Drivers contains the optional CH340/CH341 files for an unrecognized adapter.
