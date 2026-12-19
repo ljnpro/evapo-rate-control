@@ -1,0 +1,9 @@
+* -text
+*.png binary
+*.webp binary
+*.pdf binary
+*.ico binary
+*.ttf binary
+*.dll binary
+*.cat binary
+*.sys binary

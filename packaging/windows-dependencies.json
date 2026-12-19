@@ -1,0 +1,90 @@
+[
+  {
+    "package": "pyside6-essentials",
+    "version": "6.12.0",
+    "file": "wheels/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+    "upstream": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+    "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42",
+    "size": 82153795
+  },
+  {
+    "package": "shiboken6",
+    "version": "6.12.0",
+    "file": "wheels/shiboken6-6.12.0-cp310-abi3-win_amd64.whl",
+    "upstream": "https://files.pythonhosted.org/packages/2a/b6/bee97e7a2edeab72aafabb46ee5adc939790a638d107860b4cad7a20e407/shiboken6-6.12.0-cp310-abi3-win_amd64.whl",
+    "sha256": "a1906cb8116869178c64b6bab52623bbc8b4ceed7b30bfc3c9aa0f6e67f6438e",
+    "size": 1265476
+  },
+  {
+    "package": "pyserial",
+    "version": "3.5",
+    "file": "wheels/pyserial-3.5-py2.py3-none-any.whl",
+    "upstream": "https://files.pythonhosted.org/packages/07/bc/587a445451b253b285629263eb51c2d8e9bcea4fc97826266d186f96f558/pyserial-3.5-py2.py3-none-any.whl",
+    "sha256": "c4451db6ba391ca6ca299fb3ec7bae67a5c55dde170964c7a14ceefec02f2cf0",
+    "size": 90585
+  },
+  {
+    "package": "pyinstaller",
+    "version": "6.20.0",
+    "file": "wheels/pyinstaller-6.20.0-py3-none-win_amd64.whl",
+    "upstream": "https://files.pythonhosted.org/packages/76/8c/300f57578882cce259bfb5ae56fda3b69caa3fe9df40a176c719920ea6e2/pyinstaller-6.20.0-py3-none-win_amd64.whl",
+    "sha256": "d588844e890ee80c4365867f98146636e1849bbca8e4284bbf0c809aff0f161a",
+    "size": 1391851
+  },
+  {
+    "package": "pyinstaller-hooks-contrib",
+    "version": "2026.9",
+    "file": "wheels/pyinstaller_hooks_contrib-2026.9-py3-none-any.whl",
+    "upstream": "https://files.pythonhosted.org/packages/93/fe/ded0e20de0580257d97dbabb4db7ab4d96ad8ade7d41149e66308057cf52/pyinstaller_hooks_contrib-2026.9-py3-none-any.whl",
+    "sha256": "fb3e67dd64122561724c48ad0366ac9e8c16e638b63bf7d85de03bf3fdbf06c3",
+    "size": 462931
+  },
+  {
+    "package": "altgraph",
+    "version": "0.17.5",
+    "file": "wheels/altgraph-0.17.5-py2.py3-none-any.whl",
+    "upstream": "https://files.pythonhosted.org/packages/a9/ba/000a1996d4308bc65120167c21241a3b205464a2e0b58deda26ae8ac21d1/altgraph-0.17.5-py2.py3-none-any.whl",
+    "sha256": "f3a22400bce1b0c701683820ac4f3b159cd301acab067c51c653e06961600597",
+    "size": 21228
+  },
+  {
+    "package": "pefile",
+    "version": "2024.8.26",
+    "file": "wheels/pefile-2024.8.26-py3-none-any.whl",
+    "upstream": "https://files.pythonhosted.org/packages/54/16/12b82f791c7f50ddec566873d5bdd245baa1491bac11d15ffb98aecc8f8b/pefile-2024.8.26-py3-none-any.whl",
+    "sha256": "76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f",
+    "size": 74766
+  },
+  {
+    "package": "packaging",
+    "version": "26.3",
+    "file": "wheels/packaging-26.3-py3-none-any.whl",
+    "upstream": "https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl",
+    "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+    "size": 129956
+  },
+  {
+    "package": "pywin32-ctypes",
+    "version": "0.2.3",
+    "file": "wheels/pywin32_ctypes-0.2.3-py3-none-any.whl",
+    "upstream": "https://files.pythonhosted.org/packages/de/3d/8161f7711c017e01ac9f008dfddd9410dff3674334c233bde66e7ba65bbf/pywin32_ctypes-0.2.3-py3-none-any.whl",
+    "sha256": "8a1513379d709975552d202d942d9837758905c8d01eb82b8bcc30918929e7b8",
+    "size": 30756
+  },
+  {
+    "package": "setuptools",
+    "version": "84.2.1",
+    "file": "wheels/setuptools-84.2.1-py3-none-any.whl",
+    "upstream": "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl",
+    "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+    "size": 876263
+  },
+  {
+    "package": "cpython",
+    "version": "3.12.16",
+    "file": "runtime/cpython-3.12.16+20261201-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+    "upstream": "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.12.16%2B20261201-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+    "sha256": "952f83b16f7e8023bac5e1c48dba9e4c1b9a14d63341eb5433c05869093acb97",
+    "size": 22379892
+  }
+]
